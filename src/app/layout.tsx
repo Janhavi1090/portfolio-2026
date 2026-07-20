@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Give_You_Glory, Caramel, Tiro_Devanagari_Hindi, Hedvig_Letters_Serif } from "next/font/google";
+import LenisProvider from "@/components/LenisProvider";
+
 import "./globals.css";
 
 const geistSans = Geist({
@@ -10,6 +13,30 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+});
+
+const giveYouGlory = Give_You_Glory({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-give-you-glory",
+});
+
+const caramel = Caramel({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-caramel",
+});
+
+const tiroDevanagariHindi = Tiro_Devanagari_Hindi({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-hindi",
+});
+
+const hedvigLettersSerif = Hedvig_Letters_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-hedvig-letters-serif",
 });
 
 export const metadata: Metadata = {
@@ -25,9 +52,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${giveYouGlory.variable} ${caramel.variable} ${tiroDevanagariHindi.variable} ${hedvigLettersSerif.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <LenisProvider />
+        {children}
+      </body>
     </html>
   );
 }
