@@ -1736,11 +1736,11 @@ p4Ids.forEach((id) => {
             </div>
 
             <div id="photo1" style={{ position: "absolute", left: "464px", top: "20px", width: "120px", height: "140px", opacity: 0, transform: "rotate(-6deg)", zIndex: 2 }}>
-              <img src="/janhavi-photo2.jpg" alt="Memory 1" style={{ width: "100%", height: "100%", objectFit: "cover", boxShadow: "2px 4px 12px rgba(0,0,0,0.15)", display: "block" }} />
+              <img src="/memory-2.png" alt="Memory 1" style={{ width: "100%", height: "100%", objectFit: "cover", boxShadow: "2px 4px 12px rgba(0,0,0,0.15)", display: "block" }} />
             </div>
 
             <div id="photo2" style={{ position: "absolute", right: "350px", top: "-50px", width: "120px", height: "140px", opacity: 0, transform: "rotate(5deg)", zIndex: 2 }}>
-              <img src="/janhavi-photo2.jpg" alt="Memory 2" style={{ width: "100%", height: "100%", objectFit: "cover", boxShadow: "2px 4px 12px rgba(0,0,0,0.15)", display: "block" }} />
+              <img src="/memory-1.png" alt="Memory 2" style={{ width: "100%", height: "100%", objectFit: "cover", boxShadow: "2px 4px 12px rgba(0,0,0,0.15)", display: "block" }} />
             </div>
 
             <div id="sydney-pin" style={{ position: "absolute", right: "40px", top: "82px", display: "flex", flexDirection: "column", alignItems: "center", gap: "2px", zIndex: 3 }}>
